@@ -1,0 +1,16 @@
+Package: varscreen
+Title: Numeric Variable Screening and Outlier Diagnostics
+Version: 0.1.0
+Authors@R: 
+    person("Daniel", "Snyder", email = "danielsnyder@usf.edu", role = c("aut", "cre"))
+Description: Provides lightweight diagnostic functions for screening numeric
+    vectors, summarizing distribution skewness and excess kurtosis, and
+    flagging outliers using interquartile range or z-score thresholds.
+    Implements a custom S3 class with print and summary methods for
+    structured console and tabular reporting.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    stats
+Config/roxygen2/version: 8.1.1
